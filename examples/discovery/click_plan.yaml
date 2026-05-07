@@ -1,0 +1,6 @@
+plans:
+  - url_pattern: saucedemo.com
+    actions:
+      - type: wait_for
+        locator: "[data-test='username']"
+        timeout_ms: 5000

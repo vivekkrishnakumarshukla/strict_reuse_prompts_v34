@@ -1,0 +1,9 @@
+plans:
+  - url_pattern: /submission
+    actions:
+      - type: click
+        locator: "a[href*='/submissions/new'], button:has-text('New Submission')"
+  - url_pattern: /submissions/new
+    actions:
+      - type: wait_for
+        locator: "form, [data-test='submission-form']"
